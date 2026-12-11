@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yared's Personal Task Manager</title>
+  </head>
+  <body>
+    <header>
+      <h1>My Personal Task Manager</h1>
+      <p>Plan your day, manage your tasks, and achieve your goals.</p>
+
+      <nav>
+        <a href="#dashboard">Dashboard</a> | <a href="#tasks">My Tasks</a> |
+        <a href="#categories">Categories</a> |
+        <a href="#schedule">My Schedule</a> |
+        <a href="#about">About</a>
+      </nav>
+
+      <h3>Yared Fikadu</h3>
+      <p>University Student | Self Learner</p>
+      <p>2nd Year, 1st Semester</p>
+    </header>
+
+    <main>
+      <section id="dashboard">
+        <h2>Dashboard</h2>
+        <p>Overview of my current tasks.</p>
+
+        <ul>
+          <li>Total Tasks: 9</li>
+          <li>Completed: 2</li>
+          <li>Pending: 4</li>
+          <li>In Progress: 3</li>
+          <li>Overdue: 0</li>
+        </ul>
+      </section>
+
+      <section id="schedule">
+        <h2>My Weekly University Schedule</h2>
+        <p>My university courses are organized by weekday.</p>
+
+        <ul>
+          <li>Monday - Applied Mathematics III (Math2101)</li>
+          <li>Tuesday - Electronics Circuit I (ECEg2201)</li>
+          <li>Wednesday - Fundamentals of Electrical Engineering (EPCE2101)</li>
+          <li>Thursday - Data Structures and Algorithms (CSEg2101)</li>
+          <li>Friday - Geography of Ethiopia and the Horn (LART1004)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>CSEC ASTU Community Bootcamp</h2>
+        <p>Duration: 2 Months</p>
+        <p>Phase One: 4 Weeks, 12 Sessions</p>
+
+        <h3>Session Schedule</h3>
+        <ul>
+          <li>Monday - 9:00 PM</li>
+          <li>Wednesday - 9:00 PM</li>
+          <li>Friday - 9:00 PM</li>
+        </ul>
+
+        <p>Each session has homework to help me practice what I learn.</p>
+
+        <h3>Learning Topics</h3>
+        <ul>
+          <li>Frontend: HTML, CSS, JavaScript and React</li>
+          <li>Backend: Node.js, Express and REST APIs</li>
+          <li>Database: MongoDB and Mongoose</li>
+          <li>Authentication and Full Stack Development</li>
+          <li>APIs, Deployment and Practical Projects</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>AI Engineering Self Learning</h2>
+        <p>
+          During my free time, I independently study topics related to becoming
+          an AI Engineer.
+        </p>
+
+        <ul>
+          <li>Python Programming</li>
+          <li>Mathematics for Artificial Intelligence</li>
+          <li>Machine Learning and Deep Learning</li>
+          <li>Generative AI and Large Language Models</li>
+          <li>Practical AI Projects</li>
+        </ul>
+      </section>
+
+      <section id="add-task">
+        <h2>Create a New Task</h2>
+
+        <form>
+          <fieldset>
+            <legend>Task Information</legend>
+
+            <p>
+              <label for="title">Task Title:</label><br />
+              <input type="text" id="title" name="title" required />
+            </p>
+
+            <p>
+              <label for="description">Description:</label><br />
+              <textarea id="description" name="description" rows="3"></textarea>
+            </p>
+
+            <p>
+              <label for="due-date">Due Date:</label><br />
+              <input type="date" id="due-date" name="due-date" required />
+            </p>
+
+            <p>
+              <label for="time">Planned Time:</label><br />
+              <input type="time" id="time" name="time" />
+            </p>
+
+            <p>
+              <label for="duration">Duration (minutes):</label><br />
+              <input type="number" id="duration" name="duration" min="1" />
+            </p>
+
+            <p>
+              <label for="priority">Priority:</label><br />
+              <select id="priority" name="priority">
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="category">Category:</label><br />
+              <select id="category" name="category">
+                <option>Personal</option>
+                <option>Education</option>
+                <option>Work</option>
+                <option>Health</option>
+                <option>Other</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="status">Status:</label><br />
+              <select id="status" name="status">
+                <option>Pending</option>
+                <option>In Progress</option>
+                <option>Completed</option>
+              </select>
+            </p>
+
+            <p>
+              <input type="checkbox" id="reminder" name="reminder" />
+              <label for="reminder">Set a reminder</label>
+            </p>
+
+            <button type="submit">Add Task</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <section id="tasks">
+        <h2>My Tasks</h2>
+
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Due Date</th>
+              <th>Time</th>
+              <th>Priority</th>
+              <th>Category</th>
+              <th>Status</th>
+              <th>Completed</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Study Data Structures and Algorithms</td>
+              <td>2026-12-12</td>
+              <td>7:00 PM</td>
+              <td>High</td>
+              <td>Education</td>
+              <td>In Progress</td>
+              <td>
+                <input
+                  type="checkbox"
+                  aria-label="Complete Data Structures task"
+                />
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Revise Electronics Circuit I</td>
+              <td>2026-12-13</td>
+              <td>5:00 PM</td>
+              <td>High</td>
+              <td>Education</td>
+              <td>Pending</td>
+              <td>
+                <input type="checkbox" aria-label="Complete Electronics task" />
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Practice Applied Mathematics III</td>
+              <td>2026-12-14</td>
+              <td>6:00 PM</td>
+              <td>Medium</td>
+              <td>Education</td>
+              <td>Pending</td>
+              <td>
+                <input type="checkbox" aria-label="Complete Mathematics task" />
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Review Electrical Engineering</td>
+              <td>2026-12-15</td>
+              <td>4:00 PM</td>
+              <td>Medium</td>
+              <td>Education</td>
+              <td>Pending</td>
+              <td>
+                <input
+                  type="checkbox"
+                  aria-label="Complete Electrical Engineering task"
+                />
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Read Geography Notes</td>
+              <td>2026-12-16</td>
+              <td>3:00 PM</td>
+              <td>Low</td>
+              <td>Education</td>
+              <td>Completed</td>
+              <td>
+                <input
+                  type="checkbox"
+                  checked
+                  aria-label="Geography task completed"
+                />
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Attend CSEC ASTU Bootcamp</td>
+              <td>2026-12-14</td>
+              <td>9:00 PM</td>
+              <td>High</td>
+              <td>Education</td>
+              <td>Pending</td>
+              <td>
+                <input
+                  type="checkbox"
+                  aria-label="Complete Bootcamp attendance task"
+                />
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Complete Bootcamp Homework</td>
+              <td>2026-12-15</td>
+              <td>7:00 PM</td>
+              <td>High</td>
+              <td>Education</td>
+              <td>In Progress</td>
+              <td>
+                <input
+                  type="checkbox"
+                  aria-label="Complete Bootcamp homework task"
+                />
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Learn Python for AI</td>
+              <td>2026-12-17</td>
+              <td>8:00 PM</td>
+              <td>Medium</td>
+              <td>Personal</td>
+              <td>Pending</td>
+              <td>
+                <input type="checkbox" aria-label="Complete Python task" />
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Go to the Gym</td>
+              <td>2026-12-12</td>
+              <td>6:00 AM</td>
+              <td>Medium</td>
+              <td>Health</td>
+              <td>Completed</td>
+              <td>
+                <input
+                  type="checkbox"
+                  checked
+                  aria-label="Gym task completed"
+                />
+              </td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="categories">
+        <h2>Task Categories</h2>
+
+        <article>
+          <h3>Personal</h3>
+          <p>Personal goals, hobbies and individual activities.</p>
+        </article>
+
+        <article>
+          <h3>Education</h3>
+          <p>University courses, assignments and bootcamp studies.</p>
+        </article>
+
+        <article>
+          <h3>Work</h3>
+          <p>Professional responsibilities and work-related activities.</p>
+        </article>
+
+        <article>
+          <h3>Health</h3>
+          <p>Gym workouts, exercise and healthy habits.</p>
+        </article>
+
+        <article>
+          <h3>Other</h3>
+          <p>Activities that do not fit into the other categories.</p>
+        </article>
+      </section>
+
+      <section>
+        <h2>Search and Filter Tasks</h2>
+
+        <form>
+          <p>
+            <label for="search">Search Tasks:</label><br />
+            <input
+              type="search"
+              id="search"
+              name="search"
+              placeholder="Enter task name"
+            />
+          </p>
+
+          <p>
+            <label for="filter-category">Filter by Category:</label><br />
+            <select id="filter-category" name="filter-category">
+              <option value="">All Categories</option>
+              <option>Personal</option>
+              <option>Education</option>
+              <option>Work</option>
+              <option>Health</option>
+              <option>Other</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="filter-status">Filter by Status:</label><br />
+            <select id="filter-status" name="filter-status">
+              <option value="">All Statuses</option>
+              <option>Pending</option>
+              <option>In Progress</option>
+              <option>Completed</option>
+            </select>
+          </p>
+
+          <button type="submit">Search</button>
+        </form>
+      </section>
+
+      <section id="about">
+        <h2>About This Project</h2>
+        <p>
+          This Personal Task Manager helps me organize university studies,
+          bootcamp sessions, personal learning and daily activities. My goal is
+          to manage my time effectively and become more productive.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <h2>My Personal Task Manager</h2>
+      <p>Developed by Yared Fikadu</p>
+      <p>Copyright &copy; 2026. All rights reserved.</p>
+      <p>Contact: <a href="mailto:yaredusk@gmail.com">Email Me</a></p>
+    </footer>
+  </body>
+</html>
