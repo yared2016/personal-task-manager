@@ -3,59 +3,106 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yared's Personal Task Manager</title>
+    <meta
+      name="description"
+      content="A personal task manager for organizing university studies, learning goals and daily activities."
+    />
+    <title>My Personal Task Manager</title>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <header>
-      <h1>My Personal Task Manager</h1>
-      <p>Plan your day, manage your tasks, and achieve your goals.</p>
+    <header class="site-header">
+      <div class="header-container">
+        <div class="brand">
+          <h1>My Personal Task Manager</h1>
+          <p>Plan your day, manage your tasks, and achieve your goals.</p>
+        </div>
 
-      <nav>
-        <a href="#dashboard">Dashboard</a> | <a href="#tasks">My Tasks</a> |
-        <a href="#categories">Categories</a> |
-        <a href="#schedule">My Schedule</a> |
-        <a href="#about">About</a>
-      </nav>
+        <nav aria-label="Main navigation">
+          <a href="#dashboard">Dashboard</a>
+          <a href="#tasks">My Tasks</a>
+          <a href="#categories">Categories</a>
+          <a href="#schedule">My Schedule</a>
+          <a href="#about">About</a>
+        </nav>
 
-      <h3>Yared Fikadu</h3>
-      <p>University Student | Self Learner</p>
-      <p>2nd Year, 1st Semester</p>
+        <div class="profile-info">
+          <h2>Yared Fikadu</h2>
+          <p>University Student | Self Learner</p>
+          <p>2nd Year, 1st Semester</p>
+        </div>
+      </div>
     </header>
 
-    <main>
-      <section id="dashboard">
-        <h2>Dashboard</h2>
-        <p>Overview of my current tasks.</p>
+    <main class="main-container">
+      <section id="dashboard" class="content-section">
+        <div class="section-heading">
+          <h2>Dashboard</h2>
+          <p>Overview of my current tasks.</p>
+        </div>
 
-        <ul>
-          <li>Total Tasks: 9</li>
-          <li>Completed: 2</li>
-          <li>Pending: 4</li>
-          <li>In Progress: 3</li>
-          <li>Overdue: 0</li>
+        <ul class="stats-grid">
+          <li class="stat-card">
+            <span class="stat-number">9</span>
+            <span class="stat-label">Total Tasks</span>
+          </li>
+          <li class="stat-card">
+            <span class="stat-number">2</span>
+            <span class="stat-label">Completed</span>
+          </li>
+          <li class="stat-card">
+            <span class="stat-number">4</span>
+            <span class="stat-label">Pending</span>
+          </li>
+          <li class="stat-card">
+            <span class="stat-number">3</span>
+            <span class="stat-label">In Progress</span>
+          </li>
+          <li class="stat-card">
+            <span class="stat-number">0</span>
+            <span class="stat-label">Overdue</span>
+          </li>
         </ul>
       </section>
 
-      <section id="schedule">
-        <h2>My Weekly University Schedule</h2>
-        <p>My university courses are organized by weekday.</p>
+      <section id="schedule" class="content-section">
+        <div class="section-heading">
+          <h2>My Weekly University Schedule</h2>
+          <p>My university courses are organized by weekday.</p>
+        </div>
 
-        <ul>
-          <li>Monday - Applied Mathematics III (Math2101)</li>
-          <li>Tuesday - Electronics Circuit I (ECEg2201)</li>
-          <li>Wednesday - Fundamentals of Electrical Engineering (EPCE2101)</li>
-          <li>Thursday - Data Structures and Algorithms (CSEg2101)</li>
-          <li>Friday - Geography of Ethiopia and the Horn (LART1004)</li>
+        <ul class="schedule-list">
+          <li>
+            <strong>Monday</strong
+            ><span>Applied Mathematics III (Math2101)</span>
+          </li>
+          <li>
+            <strong>Tuesday</strong
+            ><span>Electronics Circuit I (ECEg2201)</span>
+          </li>
+          <li>
+            <strong>Wednesday</strong
+            ><span>Fundamentals of Electrical Engineering (EPCE2101)</span>
+          </li>
+          <li>
+            <strong>Thursday</strong
+            ><span>Data Structures and Algorithms (CSEg2101)</span>
+          </li>
+          <li>
+            <strong>Friday</strong
+            ><span>Geography of Ethiopia and the Horn (LART1004)</span>
+          </li>
         </ul>
       </section>
 
-      <section>
-        <h2>CSEC ASTU Community Bootcamp</h2>
-        <p>Duration: 2 Months</p>
-        <p>Phase One: 4 Weeks, 12 Sessions</p>
+      <section id="bootcamp" class="content-section">
+        <div class="section-heading">
+          <h2>CSEC ASTU Community Bootcamp</h2>
+          <p>Overall Duration: 2 Months | Phase One: 4 Weeks, 12 Sessions</p>
+        </div>
 
         <h3>Session Schedule</h3>
-        <ul>
+        <ul class="simple-list">
           <li>Monday - 9:00 PM</li>
           <li>Wednesday - 9:00 PM</li>
           <li>Friday - 9:00 PM</li>
@@ -64,7 +111,7 @@
         <p>Each session has homework to help me practice what I learn.</p>
 
         <h3>Learning Topics</h3>
-        <ul>
+        <ul class="topic-list">
           <li>Frontend: HTML, CSS, JavaScript and React</li>
           <li>Backend: Node.js, Express and REST APIs</li>
           <li>Database: MongoDB and Mongoose</li>
@@ -73,14 +120,16 @@
         </ul>
       </section>
 
-      <section>
-        <h2>AI Engineering Self Learning</h2>
-        <p>
-          During my free time, I independently study topics related to becoming
-          an AI Engineer.
-        </p>
+      <section id="self-learning" class="content-section">
+        <div class="section-heading">
+          <h2>AI Engineering Self Learning</h2>
+          <p>
+            During my free time, I independently study topics related to
+            becoming an AI Engineer.
+          </p>
+        </div>
 
-        <ul>
+        <ul class="topic-list">
           <li>Python Programming</li>
           <li>Mathematics for Artificial Intelligence</li>
           <li>Machine Learning and Deep Learning</li>
@@ -89,333 +138,419 @@
         </ul>
       </section>
 
-      <section id="add-task">
-        <h2>Create a New Task</h2>
+      <section id="add-task" class="content-section">
+        <div class="section-heading">
+          <h2>Create a New Task</h2>
+          <p>Add an activity and plan when you want to complete it.</p>
+        </div>
 
-        <form>
+        <form action="#" method="get">
           <fieldset>
             <legend>Task Information</legend>
 
-            <p>
-              <label for="title">Task Title:</label><br />
-              <input type="text" id="title" name="title" required />
-            </p>
+            <div class="form-grid">
+              <div class="form-group full-width">
+                <label for="title">Task Title</label>
+                <input
+                  type="text"
+                  id="title"
+                  name="title"
+                  placeholder="Enter task title"
+                  required
+                />
+              </div>
 
-            <p>
-              <label for="description">Description:</label><br />
-              <textarea id="description" name="description" rows="3"></textarea>
-            </p>
+              <div class="form-group full-width">
+                <label for="description">Description</label>
+                <textarea
+                  id="description"
+                  name="description"
+                  rows="3"
+                  placeholder="Describe your task"
+                ></textarea>
+              </div>
 
-            <p>
-              <label for="due-date">Due Date:</label><br />
-              <input type="date" id="due-date" name="due-date" required />
-            </p>
+              <div class="form-group">
+                <label for="due-date">Due Date</label>
+                <input type="date" id="due-date" name="due-date" required />
+              </div>
 
-            <p>
-              <label for="time">Planned Time:</label><br />
-              <input type="time" id="time" name="time" />
-            </p>
+              <div class="form-group">
+                <label for="time">Planned Time</label>
+                <input type="time" id="time" name="time" />
+              </div>
 
-            <p>
-              <label for="duration">Duration (minutes):</label><br />
-              <input type="number" id="duration" name="duration" min="1" />
-            </p>
+              <div class="form-group">
+                <label for="duration">Duration (minutes)</label>
+                <input
+                  type="number"
+                  id="duration"
+                  name="duration"
+                  min="1"
+                  placeholder="e.g. 60"
+                />
+              </div>
 
-            <p>
-              <label for="priority">Priority:</label><br />
-              <select id="priority" name="priority">
-                <option>Low</option>
-                <option>Medium</option>
-                <option>High</option>
-              </select>
-            </p>
+              <div class="form-group">
+                <label for="priority">Priority</label>
+                <select id="priority" name="priority" required>
+                  <option value="">Choose priority</option>
+                  <option value="low">Low</option>
+                  <option value="medium">Medium</option>
+                  <option value="high">High</option>
+                </select>
+              </div>
 
-            <p>
-              <label for="category">Category:</label><br />
-              <select id="category" name="category">
-                <option>Personal</option>
-                <option>Education</option>
-                <option>Work</option>
-                <option>Health</option>
-                <option>Other</option>
-              </select>
-            </p>
+              <div class="form-group">
+                <label for="category">Category</label>
+                <select id="category" name="category" required>
+                  <option value="">Choose category</option>
+                  <option value="personal">Personal</option>
+                  <option value="education">Education</option>
+                  <option value="work">Work</option>
+                  <option value="health">Health</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
 
-            <p>
-              <label for="status">Status:</label><br />
-              <select id="status" name="status">
-                <option>Pending</option>
-                <option>In Progress</option>
-                <option>Completed</option>
-              </select>
-            </p>
+              <div class="form-group">
+                <label for="status">Status</label>
+                <select id="status" name="status">
+                  <option value="pending">Pending</option>
+                  <option value="in-progress">In Progress</option>
+                  <option value="completed">Completed</option>
+                </select>
+              </div>
 
-            <p>
-              <input type="checkbox" id="reminder" name="reminder" />
-              <label for="reminder">Set a reminder</label>
-            </p>
+              <div class="form-group full-width checkbox-group">
+                <input type="checkbox" id="reminder" name="reminder" />
+                <label for="reminder">Set a reminder for this task</label>
+              </div>
 
-            <button type="submit">Add Task</button>
+              <div class="form-group full-width">
+                <button type="submit" class="primary-button">Add Task</button>
+              </div>
+            </div>
           </fieldset>
         </form>
       </section>
 
-      <section id="tasks">
-        <h2>My Tasks</h2>
+      <section id="tasks" class="content-section">
+        <div class="section-heading">
+          <h2>My Tasks</h2>
+          <p>My current university, bootcamp and personal activities.</p>
+        </div>
 
-        <table border="1">
-          <thead>
-            <tr>
-              <th>Task</th>
-              <th>Due Date</th>
-              <th>Time</th>
-              <th>Priority</th>
-              <th>Category</th>
-              <th>Status</th>
-              <th>Completed</th>
-              <th>Actions</th>
-            </tr>
-          </thead>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Task</th>
+                <th scope="col">Due Date</th>
+                <th scope="col">Time</th>
+                <th scope="col">Priority</th>
+                <th scope="col">Category</th>
+                <th scope="col">Status</th>
+                <th scope="col">Completed</th>
+                <th scope="col">Actions</th>
+              </tr>
+            </thead>
 
-          <tbody>
-            <tr>
-              <td>Study Data Structures and Algorithms</td>
-              <td>2026-12-12</td>
-              <td>7:00 PM</td>
-              <td>High</td>
-              <td>Education</td>
-              <td>In Progress</td>
-              <td>
-                <input
-                  type="checkbox"
-                  aria-label="Complete Data Structures task"
-                />
-              </td>
-              <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
-              </td>
-            </tr>
+            <tbody>
+              <tr>
+                <td data-label="Task">Study Data Structures and Algorithms</td>
+                <td data-label="Due Date">2026-12-13</td>
+                <td data-label="Time">7:00 PM</td>
+                <td data-label="Priority">
+                  <span class="priority high">High</span>
+                </td>
+                <td data-label="Category">Education</td>
+                <td data-label="Status">
+                  <span class="status in-progress">In Progress</span>
+                </td>
+                <td data-label="Completed">
+                  <input
+                    type="checkbox"
+                    aria-label="Complete Data Structures task"
+                  />
+                </td>
+                <td data-label="Actions" class="action-buttons">
+                  <button type="button" class="edit-button">Edit</button>
+                  <button type="button" class="delete-button">Delete</button>
+                </td>
+              </tr>
 
-            <tr>
-              <td>Revise Electronics Circuit I</td>
-              <td>2026-12-13</td>
-              <td>5:00 PM</td>
-              <td>High</td>
-              <td>Education</td>
-              <td>Pending</td>
-              <td>
-                <input type="checkbox" aria-label="Complete Electronics task" />
-              </td>
-              <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
-              </td>
-            </tr>
+              <tr>
+                <td data-label="Task">Revise Electronics Circuit I</td>
+                <td data-label="Due Date">2026-12-14</td>
+                <td data-label="Time">8:00 AM</td>
+                <td data-label="Priority">
+                  <span class="priority high">High</span>
+                </td>
+                <td data-label="Category">Education</td>
+                <td data-label="Status">
+                  <span class="status pending">Pending</span>
+                </td>
+                <td data-label="Completed">
+                  <input
+                    type="checkbox"
+                    aria-label="Complete Electronics Circuit task"
+                  />
+                </td>
+                <td data-label="Actions" class="action-buttons">
+                  <button type="button" class="edit-button">Edit</button>
+                  <button type="button" class="delete-button">Delete</button>
+                </td>
+              </tr>
 
-            <tr>
-              <td>Practice Applied Mathematics III</td>
-              <td>2026-12-14</td>
-              <td>6:00 PM</td>
-              <td>Medium</td>
-              <td>Education</td>
-              <td>Pending</td>
-              <td>
-                <input type="checkbox" aria-label="Complete Mathematics task" />
-              </td>
-              <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
-              </td>
-            </tr>
+              <tr>
+                <td data-label="Task">Practice Applied Mathematics III</td>
+                <td data-label="Due Date">2026-12-15</td>
+                <td data-label="Time">9:00 AM</td>
+                <td data-label="Priority">
+                  <span class="priority medium">Medium</span>
+                </td>
+                <td data-label="Category">Education</td>
+                <td data-label="Status">
+                  <span class="status pending">Pending</span>
+                </td>
+                <td data-label="Completed">
+                  <input
+                    type="checkbox"
+                    aria-label="Complete Applied Mathematics task"
+                  />
+                </td>
+                <td data-label="Actions" class="action-buttons">
+                  <button type="button" class="edit-button">Edit</button>
+                  <button type="button" class="delete-button">Delete</button>
+                </td>
+              </tr>
 
-            <tr>
-              <td>Review Electrical Engineering</td>
-              <td>2026-12-15</td>
-              <td>4:00 PM</td>
-              <td>Medium</td>
-              <td>Education</td>
-              <td>Pending</td>
-              <td>
-                <input
-                  type="checkbox"
-                  aria-label="Complete Electrical Engineering task"
-                />
-              </td>
-              <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
-              </td>
-            </tr>
+              <tr>
+                <td data-label="Task">Review Electrical Engineering</td>
+                <td data-label="Due Date">2026-12-16</td>
+                <td data-label="Time">10:00 AM</td>
+                <td data-label="Priority">
+                  <span class="priority medium">Medium</span>
+                </td>
+                <td data-label="Category">Education</td>
+                <td data-label="Status">
+                  <span class="status pending">Pending</span>
+                </td>
+                <td data-label="Completed">
+                  <input
+                    type="checkbox"
+                    aria-label="Complete Electrical Engineering task"
+                  />
+                </td>
+                <td data-label="Actions" class="action-buttons">
+                  <button type="button" class="edit-button">Edit</button>
+                  <button type="button" class="delete-button">Delete</button>
+                </td>
+              </tr>
 
-            <tr>
-              <td>Read Geography Notes</td>
-              <td>2026-12-16</td>
-              <td>3:00 PM</td>
-              <td>Low</td>
-              <td>Education</td>
-              <td>Completed</td>
-              <td>
-                <input
-                  type="checkbox"
-                  checked
-                  aria-label="Geography task completed"
-                />
-              </td>
-              <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
-              </td>
-            </tr>
+              <tr class="completed-task">
+                <td data-label="Task">Read Geography Notes</td>
+                <td data-label="Due Date">2026-12-10</td>
+                <td data-label="Time">5:00 PM</td>
+                <td data-label="Priority">
+                  <span class="priority low">Low</span>
+                </td>
+                <td data-label="Category">Education</td>
+                <td data-label="Status">
+                  <span class="status completed">Completed</span>
+                </td>
+                <td data-label="Completed">
+                  <input
+                    type="checkbox"
+                    checked
+                    aria-label="Geography task completed"
+                  />
+                </td>
+                <td data-label="Actions" class="action-buttons">
+                  <button type="button" class="edit-button">Edit</button>
+                  <button type="button" class="delete-button">Delete</button>
+                </td>
+              </tr>
 
-            <tr>
-              <td>Attend CSEC ASTU Bootcamp</td>
-              <td>2026-12-14</td>
-              <td>9:00 PM</td>
-              <td>High</td>
-              <td>Education</td>
-              <td>Pending</td>
-              <td>
-                <input
-                  type="checkbox"
-                  aria-label="Complete Bootcamp attendance task"
-                />
-              </td>
-              <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
-              </td>
-            </tr>
+              <tr>
+                <td data-label="Task">Attend CSEC ASTU Bootcamp</td>
+                <td data-label="Due Date">2026-12-14</td>
+                <td data-label="Time">9:00 PM</td>
+                <td data-label="Priority">
+                  <span class="priority high">High</span>
+                </td>
+                <td data-label="Category">Education</td>
+                <td data-label="Status">
+                  <span class="status pending">Pending</span>
+                </td>
+                <td data-label="Completed">
+                  <input
+                    type="checkbox"
+                    aria-label="Complete Bootcamp attendance task"
+                  />
+                </td>
+                <td data-label="Actions" class="action-buttons">
+                  <button type="button" class="edit-button">Edit</button>
+                  <button type="button" class="delete-button">Delete</button>
+                </td>
+              </tr>
 
-            <tr>
-              <td>Complete Bootcamp Homework</td>
-              <td>2026-12-15</td>
-              <td>7:00 PM</td>
-              <td>High</td>
-              <td>Education</td>
-              <td>In Progress</td>
-              <td>
-                <input
-                  type="checkbox"
-                  aria-label="Complete Bootcamp homework task"
-                />
-              </td>
-              <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
-              </td>
-            </tr>
+              <tr>
+                <td data-label="Task">Complete Bootcamp Homework</td>
+                <td data-label="Due Date">2026-12-15</td>
+                <td data-label="Time">7:00 PM</td>
+                <td data-label="Priority">
+                  <span class="priority high">High</span>
+                </td>
+                <td data-label="Category">Education</td>
+                <td data-label="Status">
+                  <span class="status in-progress">In Progress</span>
+                </td>
+                <td data-label="Completed">
+                  <input
+                    type="checkbox"
+                    aria-label="Complete Bootcamp homework task"
+                  />
+                </td>
+                <td data-label="Actions" class="action-buttons">
+                  <button type="button" class="edit-button">Edit</button>
+                  <button type="button" class="delete-button">Delete</button>
+                </td>
+              </tr>
 
-            <tr>
-              <td>Learn Python for AI</td>
-              <td>2026-12-17</td>
-              <td>8:00 PM</td>
-              <td>Medium</td>
-              <td>Personal</td>
-              <td>Pending</td>
-              <td>
-                <input type="checkbox" aria-label="Complete Python task" />
-              </td>
-              <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
-              </td>
-            </tr>
+              <tr>
+                <td data-label="Task">Learn Python for AI</td>
+                <td data-label="Due Date">2026-12-17</td>
+                <td data-label="Time">8:00 PM</td>
+                <td data-label="Priority">
+                  <span class="priority medium">Medium</span>
+                </td>
+                <td data-label="Category">Personal</td>
+                <td data-label="Status">
+                  <span class="status pending">Pending</span>
+                </td>
+                <td data-label="Completed">
+                  <input type="checkbox" aria-label="Complete Python task" />
+                </td>
+                <td data-label="Actions" class="action-buttons">
+                  <button type="button" class="edit-button">Edit</button>
+                  <button type="button" class="delete-button">Delete</button>
+                </td>
+              </tr>
 
-            <tr>
-              <td>Go to the Gym</td>
-              <td>2026-12-12</td>
-              <td>6:00 AM</td>
-              <td>Medium</td>
-              <td>Health</td>
-              <td>Completed</td>
-              <td>
-                <input
-                  type="checkbox"
-                  checked
-                  aria-label="Gym task completed"
-                />
-              </td>
-              <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
-              </td>
-            </tr>
-          </tbody>
-        </table>
+              <tr class="completed-task">
+                <td data-label="Task">Go to the Gym</td>
+                <td data-label="Due Date">2026-12-12</td>
+                <td data-label="Time">6:00 AM</td>
+                <td data-label="Priority">
+                  <span class="priority medium">Medium</span>
+                </td>
+                <td data-label="Category">Health</td>
+                <td data-label="Status">
+                  <span class="status completed">Completed</span>
+                </td>
+                <td data-label="Completed">
+                  <input
+                    type="checkbox"
+                    checked
+                    aria-label="Gym task completed"
+                  />
+                </td>
+                <td data-label="Actions" class="action-buttons">
+                  <button type="button" class="edit-button">Edit</button>
+                  <button type="button" class="delete-button">Delete</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
-      <section id="categories">
-        <h2>Task Categories</h2>
+      <section id="categories" class="content-section">
+        <div class="section-heading">
+          <h2>Task Categories</h2>
+          <p>Different areas of my daily activities.</p>
+        </div>
 
-        <article>
-          <h3>Personal</h3>
-          <p>Personal goals, hobbies and individual activities.</p>
-        </article>
+        <div class="category-grid">
+          <article class="category-card personal-card">
+            <h3>Personal</h3>
+            <p>Personal goals, hobbies and individual activities.</p>
+          </article>
 
-        <article>
-          <h3>Education</h3>
-          <p>University courses, assignments and bootcamp studies.</p>
-        </article>
+          <article class="category-card education-card">
+            <h3>Education</h3>
+            <p>University courses, assignments and bootcamp studies.</p>
+          </article>
 
-        <article>
-          <h3>Work</h3>
-          <p>Professional responsibilities and work-related activities.</p>
-        </article>
+          <article class="category-card work-card">
+            <h3>Work</h3>
+            <p>Professional responsibilities and work-related activities.</p>
+          </article>
 
-        <article>
-          <h3>Health</h3>
-          <p>Gym workouts, exercise and healthy habits.</p>
-        </article>
+          <article class="category-card health-card">
+            <h3>Health</h3>
+            <p>Gym workouts, exercise and healthy habits.</p>
+          </article>
 
-        <article>
-          <h3>Other</h3>
-          <p>Activities that do not fit into the other categories.</p>
-        </article>
+          <article class="category-card other-card">
+            <h3>Other</h3>
+            <p>Activities that do not fit into the other categories.</p>
+          </article>
+        </div>
       </section>
 
-      <section>
-        <h2>Search and Filter Tasks</h2>
+      <section id="search-filter" class="content-section">
+        <div class="section-heading">
+          <h2>Search and Filter Tasks</h2>
+          <p>Find tasks by name, category or status.</p>
+        </div>
 
-        <form>
-          <p>
-            <label for="search">Search Tasks:</label><br />
+        <form action="#" method="get" class="filter-form">
+          <div class="form-group">
+            <label for="search">Search Tasks</label>
             <input
               type="search"
               id="search"
               name="search"
               placeholder="Enter task name"
             />
-          </p>
+          </div>
 
-          <p>
-            <label for="filter-category">Filter by Category:</label><br />
+          <div class="form-group">
+            <label for="filter-category">Filter by Category</label>
             <select id="filter-category" name="filter-category">
               <option value="">All Categories</option>
-              <option>Personal</option>
-              <option>Education</option>
-              <option>Work</option>
-              <option>Health</option>
-              <option>Other</option>
+              <option value="personal">Personal</option>
+              <option value="education">Education</option>
+              <option value="work">Work</option>
+              <option value="health">Health</option>
+              <option value="other">Other</option>
             </select>
-          </p>
+          </div>
 
-          <p>
-            <label for="filter-status">Filter by Status:</label><br />
+          <div class="form-group">
+            <label for="filter-status">Filter by Status</label>
             <select id="filter-status" name="filter-status">
               <option value="">All Statuses</option>
-              <option>Pending</option>
-              <option>In Progress</option>
-              <option>Completed</option>
+              <option value="pending">Pending</option>
+              <option value="in-progress">In Progress</option>
+              <option value="completed">Completed</option>
             </select>
-          </p>
+          </div>
 
-          <button type="submit">Search</button>
+          <div class="filter-button">
+            <button type="submit" class="primary-button">Search Tasks</button>
+          </div>
         </form>
       </section>
 
-      <section id="about">
-        <h2>About This Project</h2>
+      <section id="about" class="content-section">
+        <div class="section-heading">
+          <h2>About This Project</h2>
+        </div>
+
         <p>
           This Personal Task Manager helps me organize university studies,
           bootcamp sessions, personal learning and daily activities. My goal is
@@ -424,11 +559,16 @@
       </section>
     </main>
 
-    <footer>
-      <h2>My Personal Task Manager</h2>
-      <p>Developed by Yared Fikadu</p>
-      <p>Copyright &copy; 2026. All rights reserved.</p>
-      <p>Contact: <a href="mailto:yaredusk@gmail.com">Email Me</a></p>
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div>
+          <h2>My Personal Task Manager</h2>
+          <p>Developed by Yared Fikadu</p>
+        </div>
+
+        <p>Copyright &copy; 2026. All rights reserved.</p>
+        <p>Contact: <a href="mailto:yaredusk@gmail.com">Email Me</a></p>
+      </div>
     </footer>
   </body>
 </html>
