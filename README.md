@@ -20,17 +20,6 @@ Technologies Used
 - HTML5
 - CSS3
 
-Project Structure
-
-personal-task-manager/
-│
-├── index.html
-├── CSS/
-│   └── style.css
-├── assets/
-├── screenshots/
-└── README.md
-
 Getting Started
 
 1. Clone this repository.
